@@ -1,0 +1,21 @@
+{
+  "name": "تعلم الهولندية من الصفر",
+  "short_name": "تعلم الهولندية",
+  "description": "تعلم الهولندية من الصفر بالمستويات: كلمات بالنطق العربي والمعنى المصري والصورة، بطاقات، استماع، كتابة، محادثات وقواعد. إعداد: الباشمهندس محمد المهدي",
+  "lang": "ar",
+  "dir": "rtl",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#FFF7EF",
+  "theme_color": "#1E2A38",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
